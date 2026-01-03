@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marvel Website (DIV Layout)</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: black;
+            font-family: verdana;
+        }
+
+        /* ---------- TOP ROW ---------- */
+        .top {
+            height: 20vh;
+            display: flex;
+            border-bottom: 2px solid white;
+        }
+
+        .logo {
+            width: 30%;
+            border-right: 2px solid white;
+            text-align: center;
+            padding-top: 30px;
+        }
+
+        .logo img {
+            width: 200px;
+        }
+
+        .header {
+            width: 70%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .marvel-box {
+            background-color: rgb(247, 4, 4);
+            color: white;
+            font-size: 350%;
+            padding: 30px;
+            width: 30%;
+            text-align: center;
+        }
+
+        /* ---------- MENU ROW ---------- */
+        .menu {
+            height: 10vh;
+            display: flex;
+            border-bottom: 2px solid white;
+        }
+
+        .menu div {
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            line-height: 10vh;
+            border-right: 2px solid white;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            display: block;
+        }
+        .services a {
+    color: blue;
+    text-decoration: none;
+}
+
+
+        .home { width: 16%; background-color: darkred; }
+        .login { width: 16%; background-color: darkblue; }
+        .characters { width: 16%; background-color: darkgreen; }
+        .comics { width: 16%; background-color: purple; }
+        .movies { width: 16%; background-color: brown; }
+        .games { width: 20%; background-color: darkorange; }
+
+        /* ---------- BOTTOM ROW ---------- */
+        .bottom {
+            height: 70vh;
+            display: flex;
+        }
+
+        .services {
+            width: 30%;
+            background-color: gray;
+            padding: 10px;
+            overflow: auto;
+        }
+
+        .content {
+            width: 70%;
+            background-color: lightyellow;
+        }
+
+        .content iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* ---------- TEXT ---------- */
+        h2 { color: red; }
+        h3 { color: black; }
+        p { color: navy; font-family: courier; }
+        ul { color: darkgreen; font-family: courier; }
+    </style>
+</head>
+
+<body>
+
+<!-- TOP -->
+<div class="top">
+    <div class="logo">
+        <img src="logo.jpeg">
+    </div>
+
+    <div class="header">
+        <div class="marvel-box">MARVEL</div>
+    </div>
+</div>
+
+<!-- MENU -->
+<div class="menu">
+    <div class="home"><a href="home.html" target="contentFrame">Home</a></div>
+    <div class="login"><a href="login.html" target="contentFrame">Login</a></div>
+    <div class="characters"><a href="characters.html" target="contentFrame">Characters</a></div>
+    <div class="comics"><a href="comics.html" target="contentFrame">Comics</a></div>
+    <div class="movies"><a href="movies.html" target="contentFrame">About Marvel Movies</a></div>
+    <div class="games"><a href="games.html" target="contentFrame">Games</a></div>
+</div>
+
+<!-- BOTTOM -->
+<div class="bottom">
+
+    <!-- LEFT -->
+    <div class="services">
+    <h2>Services of Marvel</h2>
+
+    <h3>1. Marvel Entertainment</h3>
+
+    <p>
+        <b>
+        <a href="service_unlimited.html" target="contentFrame">
+            Marvel Unlimited
+        </a>
+        </b>
+        <br>
+        30,000+ digital comics
+    </p>
+
+    <p>
+        <b>
+        <a href="service_licensing.html" target="contentFrame">
+            Licensing & Consumer Products
+        </a>
+        </b>
+        <br>
+        Toys, games, clothing, merchandise
+    </p>
+
+    <p>
+        <b>
+        <a href="service_hq.html" target="contentFrame">
+            Marvel HQ
+        </a>
+        </b>
+        <br>
+        Kids content platform
+    </p>
+</div>
+
+
+    <!-- RIGHT -->
+    <div class="content">
+        <iframe name="contentFrame" src="home.html"></iframe>
+    </div>
+
+</div>
+
+</body>
+</html>
